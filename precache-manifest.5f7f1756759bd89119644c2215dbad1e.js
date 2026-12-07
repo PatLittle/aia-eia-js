@@ -4,11 +4,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/aia-eia-js/404.html"
   },
   {
-    "revision": "72a73122ade793b89ea68c6b76628234",
+    "revision": "2637e44abe9a572469ce97380dbbf323",
     "url": "/aia-eia-js/aia-analysis-data/aia-results-summary.json"
   },
   {
-    "revision": "2249060d181678b3d8f878ac129e98c3",
+    "revision": "8a4d356cdec347cb07790279fef112fd",
     "url": "/aia-eia-js/aia-analysis-data/aia-results.jsonl"
   },
   {
