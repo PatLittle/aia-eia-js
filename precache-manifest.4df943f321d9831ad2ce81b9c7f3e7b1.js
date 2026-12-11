@@ -4,27 +4,27 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/aia-eia-js/404.html"
   },
   {
-    "revision": "2637e44abe9a572469ce97380dbbf323",
+    "revision": "28c31e298cd421540445512707857eff",
     "url": "/aia-eia-js/aia-analysis-data/aia-results-summary.json"
   },
   {
-    "revision": "8a4d356cdec347cb07790279fef112fd",
+    "revision": "75a8a489ee9d02e44ffd491c9cf7c568",
     "url": "/aia-eia-js/aia-analysis-data/aia-results.jsonl"
   },
   {
-    "revision": "40fcd22a44afbc5ca54ec2c3ca30d904",
+    "revision": "616904d6059faba9fcdde3679a0b1df5",
     "url": "/aia-eia-js/aia-analysis-data/aia_completeness_by_organization.csv"
   },
   {
-    "revision": "fa76258babebc1c50951dae0e2929f4e",
+    "revision": "1107bd53998b3bb8aa1bbd967c4c9662",
     "url": "/aia-eia-js/aia-analysis-data/aia_publications_by_year.csv"
   },
   {
-    "revision": "8f2824e6f678ac471be178f669bf1b1b",
+    "revision": "dd2f1defb0ab4b12eb2c4a0df3109d94",
     "url": "/aia-eia-js/aia-analysis-data/aia_report_assessments.csv"
   },
   {
-    "revision": "f3df52bf5ee47b036655a3102e08cfce",
+    "revision": "fbd34c01a8184e4878807d59d5fcb1bd",
     "url": "/aia-eia-js/aia-analysis-data/completed-aias.json"
   },
   {

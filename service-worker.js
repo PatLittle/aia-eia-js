@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/aia-eia-js/precache-manifest.5f7f1756759bd89119644c2215dbad1e.js"
+  "/aia-eia-js/precache-manifest.4df943f321d9831ad2ce81b9c7f3e7b1.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "aia-eia-js"});

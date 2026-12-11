@@ -182,6 +182,19 @@
     "source": "published"
   },
   {
+    "package_id": "66f2c282-d34a-4f06-96cd-0fcb6e8b91cc",
+    "title_en": "Algorithm Impact Assessment Cyclops Label Verification Tool",
+    "title_fr": "Évaluation de l’impact de l’algorithme Outil de vérification des étiquettes Cyclope",
+    "organization_en": "Health Canada | Santé Canada",
+    "organization_fr": "Health Canada | Santé Canada",
+    "publication_date": "2026-12-11T20:31:07.219944",
+    "aia_version": "v1.0.1",
+    "impact_level": "Level 1",
+    "dataset_url": "https://open.canada.ca/data/en/dataset/66f2c282-d34a-4f06-96cd-0fcb6e8b91cc",
+    "resource_url": "https://open.canada.ca/data/dataset/66f2c282-d34a-4f06-96cd-0fcb6e8b91cc/resource/460358f2-0cce-4d96-ae65-58debce02e9a/download/aia-results_dec-1-2026.json",
+    "source": "published"
+  },
+  {
     "package_id": "6cba99b1-ea2c-4f8a-b954-3843ecd3a7f0",
     "title_en": "Algorithmic Impact Assessment - Advanced Analytics Triage of Overseas Temporary Resident Visa Applications",
     "title_fr": "Évaluation d'incidence algorithmique - le Triage au moyen de l’analyse avancée des demandes de visa de résident temporaire présentées depuis l’étranger",
@@ -361,6 +374,19 @@
     "impact_level": "Level 1",
     "dataset_url": "https://open.canada.ca/data/en/dataset/d5b89acc-5f2a-435d-b8f5-18002ba24c2a",
     "resource_url": "https://open.canada.ca/data/dataset/d5b89acc-5f2a-435d-b8f5-18002ba24c2a/resource/7c27654a-79da-498c-ab3c-4ea94bfd7452/download/aia-results-2.json",
+    "source": "published"
+  },
+  {
+    "package_id": "4cf96fc1-101d-408d-b0d2-2745ac066e06",
+    "title_en": "Algorithmic Impact Assessment Results",
+    "title_fr": "Résultats de l’évaluation de l’incidence algorithmique",
+    "organization_en": "Pacific Economic Development Canada | Développement économique Canada pour le Pacifique",
+    "organization_fr": "Pacific Economic Development Canada | Développement économique Canada pour le Pacifique",
+    "publication_date": "2026-12-10T14:33:23.255346",
+    "aia_version": "v1.0.1",
+    "impact_level": "Level 2",
+    "dataset_url": "https://open.canada.ca/data/en/dataset/4cf96fc1-101d-408d-b0d2-2745ac066e06",
+    "resource_url": "https://open.canada.ca/data/dataset/4cf96fc1-101d-408d-b0d2-2745ac066e06/resource/1d91fffd-42b8-4e84-ba14-73f6231ea0a9/download/aia-results-bil.json",
     "source": "published"
   },
   {
